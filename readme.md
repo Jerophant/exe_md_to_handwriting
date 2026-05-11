@@ -2,16 +2,6 @@
 
 Questo programma converte file .txt e .md in PDF con scrittura simulata a mano.
 
-## STRUTTURA
-
-```
-
-Desktop/handwriting-app-exe/
-├── convertitore_appunti.exe
-└── readme.md
-
-```
-
 ## UTILIZZO
 
 1. Avvia "ConvertitoreAppunti.exe"
